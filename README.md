@@ -7,6 +7,8 @@ recommendations — for both movies and TV, mixed together. Includes a "Surprise
 flow, an on-device watchlist with seen/not-interested feedback, and streaming-provider info
 per region.
 
+**Project page:** [What Do I Watch? on samirhusain.info](https://www.samirhusain.info/artifacts/whatdoiwatch)
+
 The app lives in [`whatdoiwatch-app/`](whatdoiwatch-app/). This root holds the application, the detailed system documentation, the remaining implementation plan, and a backup of the two legacy apps this replaced (Django + React, and Flask) — see [`_legacy_backup/`](_legacy_backup/) below.
 
 ## Documentation
